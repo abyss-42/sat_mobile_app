@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2505965251514625229
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 5000
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 5000
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 5000
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 827
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2262
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 09bdfb827d5a036499bfc8108493850f, type: 2}
+    - target: {fileID: 919132149155446097, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      propertyPath: m_Name
+      value: Cloud_3
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7318014301047641685}
+  m_SourcePrefab: {fileID: 100100000, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+--- !u!1 &3316782170400182684 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ad288830cc8593e4285387a79863d55c, type: 3}
+  m_PrefabInstance: {fileID: 2505965251514625229}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7318014301047641685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3316782170400182684}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ccd255ac330a204f9bdaf7d156d411e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  moveSpeedMin: 0.05
+  moveSpeedMax: 0.15
+  directionChangeIntervalMin: 2
+  directionChangeIntervalMax: 4
+  floatAmount: 0.3
+  floatSpeed: 1.5
+  totalLifetime: 10
+  fadeDuration: 3
+  centerPoint: {fileID: 0}
+  horizontalRange: 1.2
